@@ -1158,5 +1158,13 @@
     "quote_weight_kg": 50.0,
     "price_per_kg": 61.92,
     "price_per_lb": 28.0864
+  },
+  {
+    "date": "2026-12-05",
+    "timestamp": "2026-12-05T06:05:09",
+    "currency": "USD",
+    "quote_weight_kg": 50.0,
+    "price_per_kg": 61.68,
+    "price_per_lb": 27.9776
   }
 ]
